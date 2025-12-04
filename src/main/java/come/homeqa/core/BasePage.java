@@ -49,4 +49,9 @@ public class BasePage {
     public boolean isContains(String text, WebElement element) {
         return element.getText().contains(text);
     }
+    public boolean shouldHaveText(WebElement element, String text, int time) {
+        return getWait(time)
+                .until(ExpectedConditions.textToBePresentInElement(element,text));
+    }
+
 }

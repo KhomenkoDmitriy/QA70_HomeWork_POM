@@ -25,4 +25,12 @@ public class HomePage extends BasePage {
         click(nestedFrames);
         return new HomePage(driver);
     }
+
+    @FindBy(css = "a[href='/upload']")
+    WebElement fileUpload;
+
+    public HomePage selectFileUpload() {
+        click(fileUpload);
+        return new HomePage(driver);
+    }
 }
